@@ -1,0 +1,1 @@
+Ez ilyen latorc lap
